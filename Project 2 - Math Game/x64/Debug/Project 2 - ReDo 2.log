@@ -1,0 +1,5 @@
+﻿  Project 2 - ReDo 2.cpp
+C:\Users\sadeq\Desktop\خارطة الطريق\Course 5\Project 2 - ReDo 2\Project 2 - ReDo 2\Project 2 - ReDo 2.cpp(87,1): warning C4715: 'GetLevelText': not all control paths return a value
+C:\Users\sadeq\Desktop\خارطة الطريق\Course 5\Project 2 - ReDo 2\Project 2 - ReDo 2\Project 2 - ReDo 2.cpp(108,1): warning C4715: 'GetOpSymbol': not all control paths return a value
+C:\Users\sadeq\Desktop\خارطة الطريق\Course 5\Project 2 - ReDo 2\Project 2 - ReDo 2\Project 2 - ReDo 2.cpp(170,1): warning C4715: 'GenerateQuestions': not all control paths return a value
+  Project 2 - ReDo 2.vcxproj -> C:\Users\sadeq\Desktop\خارطة الطريق\Course 5\Project 2 - ReDo 2\x64\Debug\Project 2 - ReDo 2.exe
